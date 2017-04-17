@@ -15,4 +15,15 @@
 * A heap is a Binary Search tree such that:
    * root is of higher priority than rightChild and leftChild
    * There is no relation of priority between rightChild and leftChild
-
+* Insert
+   * Add a node to the next available spot
+   * Push it up the tree until it supports the heap property 
+* Delete 
+   * Overwrite the root with the item in the last leaf
+   * Delete the last leaf and push the root down to support heap property
+* Array
+   * Since a heap is a complete binary tree, we can represent it using an array
+   * To find parent and children of node i:
+      * parent(i) = floor((i-1)/2)
+      * leftChild(i) = 2i+1
+      * rightChild(i) = 2i+2
