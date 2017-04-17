@@ -27,3 +27,14 @@
       * parent(i) = floor((i-1)/2)
       * leftChild(i) = 2i+1
       * rightChild(i) = 2i+2
+* Heap Sort
+   * We take advantage of the heap property to sort
+   * We "remove" the root node
+      * not really though
+      * we keep it in the same array but just don't access it
+   * Runtime: Worst case O(nlgn)
+   * In-Place: Yes
+   * Stable: No
+* Indirection
+   * To make accessing elements in the PQ constant, we can make it indexible
+   * Allows us to update objects
