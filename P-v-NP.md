@@ -49,3 +49,20 @@
 * But this would take v!
 * Can we verify the result in polynomial time?
 * Yes! We just go through the cycle and check every vertex. Done in v time
+# P = NP?
+* We know either P and NP are the same, or that P is a subset of NP.
+* Neither has been proven or disproven
+* We can prove P != Np by showing an NP problem is intractable
+* We can prove P = NP by finding a polynomial solution to a known NP problem
+* If P = NP:
+   * Cryptography would break
+      * Efficient algorithms would exist to break all they cryptography stuff. It bad.
+   * But a lot of other stuff would benefit, like predicting protein structures, making automated maths proofs, and there would exist a polynomial solution to stuff like traveling salesman
+* If P != NP:
+   * Nothing.
+   * We assume this to be the case
+# NP-Complete
+* These are the hardest problems in NP
+   * They are equally "hard"
+* Prove NP-Completeness
+   * We show that the solution to our problem could be used to solve another NP-Complete problem
